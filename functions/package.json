@@ -1,0 +1,28 @@
+{
+  "name": "trend-curator-functions",
+  "description": "Cloud Functions for Delfina Trend Curator",
+  "version": "2.0.0",
+  "private": true,
+  "main": "src/index.js",
+  "engines": {
+    "node": "20"
+  },
+  "scripts": {
+    "lint": "eslint src/",
+    "serve": "firebase emulators:start --only functions",
+    "deploy": "firebase deploy --only functions",
+    "logs": "firebase functions:log",
+    "test:ingestion": "node -e \"require('./src/ingestion/pipeline.js')._testPipeline()\""
+  },
+  "dependencies": {
+    "firebase-admin": "^13.0.0",
+    "firebase-functions": "^6.3.0",
+    "nodemailer": "^6.9.0",
+    "rss-parser": "^3.13.0",
+    "axios": "^1.7.0",
+    "@google/generative-ai": "^0.24.0"
+  },
+  "devDependencies": {
+    "eslint": "^8.57.0"
+  }
+}
