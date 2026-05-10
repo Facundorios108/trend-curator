@@ -1,0 +1,25 @@
+.feed {
+  min-height: calc(100dvh - var(--header-height) - var(--bottom-nav-height));
+}
+
+.feed__empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 60vh;
+  padding: var(--content-padding);
+  text-align: center;
+}
+
+.feed__empty-title {
+  font-size: var(--font-size-lg);
+  font-weight: 400;
+  color: var(--color-text-primary);
+  margin-bottom: var(--space-sm);
+}
+
+.feed__empty-subtitle {
+  font-size: var(--font-size-base);
+  color: var(--color-text-tertiary);
+}
